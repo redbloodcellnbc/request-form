@@ -1,8 +1,8 @@
 {
   "minVersion": "1.0",
   "latest": "1.0",
-  "effective": { "1.0": "2026-12-01" },
+  "effective": { },
   "url": "",
   "message": "",
-  "announcement": "ยินดีต้อนรับสู่\nการทดสอบระบบแบบฟอร์มใหม่\nขอบคุณครับ"
+  "announcement": ""
 }
