@@ -1,7 +1,7 @@
 {
   "minVersion": "1.0",
   "latest": "1.0",
-  "effective": { },
+  "effective": { "1.0": "2027-01-01" },
   "url": "",
   "message": "",
   "announcement": ""
